@@ -1,0 +1,22 @@
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  output_dir: "data/outputs"
+
+display:
+  currency_symbol: "₹"
+
+slotting:
+  hand_clearance_width_cm: 2.0
+  hand_clearance_depth_cm: 1.0
+  hand_clearance_height_cm: 4.0
+  heavy_item_threshold_kg: 2.0
+  heavy_item_max_tier: 2
+  top_tier_max_weight_kg: 1.0
+  confusion_threshold: 0.30
+  distance_weight_lambda: 1.0
+  confusion_penalty_lambda: 250.0
+  cp_sat_scale: 1000
+  cp_sat_time_limit_sec: 15.0
+  cp_sat_num_workers: 1
+  random_seed: 42
